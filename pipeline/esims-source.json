@@ -3397,6 +3397,285 @@
    "asOf": "2026-11-17",
    "url": "https://www.airalo.com/colombia-esim",
    "unlimited": true
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 7,
+   "priceUSD": 20,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 5,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 7,
+   "priceUSD": 26,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 10,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 15,
+   "priceUSD": 22,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 5,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 15,
+   "priceUSD": 28,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 10,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 15,
+   "priceUSD": 48,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 20,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 30,
+   "priceUSD": 24,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 5,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 30,
+   "priceUSD": 31,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 10,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 30,
+   "priceUSD": 48,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 20,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Airalo",
+   "days": 30,
+   "priceUSD": 96,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 50,
+   "network": "Bell",
+   "url": "https://www.airalo.com/canada-esim"
+  },
+  {
+   "country": "Canada",
+   "provider": "Saily",
+   "days": 15,
+   "priceUSD": 43.99,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://saily.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Saily",
+   "days": 30,
+   "priceUSD": 17.99,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 5,
+   "url": "https://saily.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Saily",
+   "days": 30,
+   "priceUSD": 30.99,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 10,
+   "url": "https://saily.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Saily",
+   "days": 30,
+   "priceUSD": 43.99,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 20,
+   "url": "https://saily.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 3,
+   "priceUSD": 18,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 5,
+   "priceUSD": 25,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 7,
+   "priceUSD": 30,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 10,
+   "priceUSD": 35,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 30,
+   "priceUSD": 13,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 5,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 30,
+   "priceUSD": 17,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 10,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 30,
+   "priceUSD": 31,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 20,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Nomad",
+   "days": 30,
+   "priceUSD": 69,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "gb": 50,
+   "url": "https://www.nomadesim.com/canada-eSIM"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 3,
+   "priceUSD": 19.9,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 5,
+   "priceUSD": 28.9,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 7,
+   "priceUSD": 36.5,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 10,
+   "priceUSD": 39.5,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 15,
+   "priceUSD": 50.5,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
+  },
+  {
+   "country": "Canada",
+   "provider": "Holafly",
+   "days": 30,
+   "priceUSD": 95.9,
+   "type": "Country",
+   "asOf": "2026-12-01",
+   "unlimited": true,
+   "url": "https://esim.holafly.com/esim-canada/"
   }
  ]
 }
