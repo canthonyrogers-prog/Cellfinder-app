@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-01",
+ "updated": "2026-12-02",
  "note": "Researched values. Each network lists its source and date under \"sources\".",
  "destinations": [
   {
@@ -15,7 +15,7 @@
        "asOf": "2026-10-05"
       }
      },
-     "priceUSD": 5.25
+     "priceUSD": 5.29
     },
     {
      "name": "Altice",
@@ -26,7 +26,7 @@
        "asOf": "2026-10-05"
       }
      },
-     "priceUSD": 9.02
+     "priceUSD": 9.09
     },
     {
      "name": "Viva",
@@ -37,7 +37,7 @@
        "asOf": "2026-10-03"
       }
      },
-     "priceUSD": 3.36
+     "priceUSD": 3.39
     }
    ],
    "coverageAvailable": false
