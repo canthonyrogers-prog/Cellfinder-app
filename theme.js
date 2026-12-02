@@ -29,11 +29,15 @@ export const makeStyles = (t) =>
     headerWrap: { backgroundColor: t.header },
     header: {
       alignItems: 'center',
-      paddingHorizontal: 20, paddingBottom: 112,
+      paddingHorizontal: 20, paddingBottom: 28,
       paddingTop: 12 + (Platform.OS === 'android' ? RNStatusBar.currentHeight || 0 : 0),
     },
     title: { textAlign: 'center', fontFamily: F.head, fontSize: 34, lineHeight: 38, color: '#FFFFFF' },
     tagline: { textAlign: 'center', fontFamily: F.body, fontSize: 16, lineHeight: 22, color: '#FFFFFF', marginTop: 4 },
+    edu: { marginTop: 16, alignSelf: 'stretch', borderRadius: 14, borderWidth: 1, borderColor: t.cardLine, backgroundColor: t.card, padding: 16 },
+    eduTitle: { fontFamily: F.head, fontSize: 20, lineHeight: 24, color: '#FFFFFF', marginBottom: 6 },
+    eduText: { fontFamily: F.body, fontSize: 14, lineHeight: 20, color: '#FFFFFF', marginTop: 6 },
+    eduBold: { fontFamily: F.label, color: '#FFE08A' },
     body: { padding: 20, paddingBottom: 56 },
     input: {
       height: 56, borderRadius: 12, borderWidth: 1.5, borderColor: t.fieldLine, backgroundColor: t.field,
@@ -63,6 +67,7 @@ export const makeStyles = (t) =>
     button: { height: 56, borderRadius: 12, backgroundColor: YELLOW, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
     buttonText: { fontFamily: F.head, fontSize: 19, color: NAVY },
     error: { fontFamily: F.body, fontSize: 15, lineHeight: 21, color: t.error, marginTop: 12 },
+    hint: { fontFamily: F.regular, fontSize: 13, color: t.muted },
     popWrap: { marginTop: 4, marginBottom: 12 },
     popRow: { flexDirection: 'row' },
     popTile: {

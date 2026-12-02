@@ -4,7 +4,11 @@
  "carriers": [
   "T-Mobile",
   "Verizon",
-  "AT&T"
+  "AT&T",
+  "Xfinity Mobile",
+  "Spectrum Mobile",
+  "Metro by T-Mobile",
+  "Cricket Wireless"
  ],
  "countries": {
   "Mexico": {
@@ -33,6 +37,39 @@
     "caution": "I could not confirm the Mexico rules for every AT&T plan. Check your plan with AT&T.",
     "url": "https://www.att.com/international/",
     "asOf": "2026-10-23"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited lines that started after March 22, 2024 include calls, texts and 5 GB of high-speed data a month here, then slower speeds. Other lines can add the Mexico and Canada Unlimited Pass.",
+    "pass": "Mexico and Canada Unlimited Pass: $5/month. Or Global Travel Pass: $10/day.",
+    "caution": "Rules depend on your plan and sign-up date. Check your plan in the Xfinity Mobile app.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Day Pass: $5 a day in Canada and Mexico",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming at no extra cost. Other plans can buy a Global Day Pass for use here.",
+    "pass": "Global Day Pass: $5 per line per 24 hours in Canada and Mexico",
+    "perDayUSD": 5,
+    "caution": "I could not confirm each plan's data limits abroad. Check your plan in the Spectrum Mobile app.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "Add-on: $5 or $10 a month",
+    "detail": "Mexico and Canada Unlimited adds unlimited talk and text, plus up to 5 GB ($5) or 10 GB ($10) of high-speed data roaming. It needs a base plan of $40 or higher.",
+    "pass": "$5/month (5 GB) or $10/month (10 GB)",
+    "caution": "Check that your plan qualifies before you travel.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Included on Smart and Supreme Unlimited",
+    "detail": "Unlimited calls and texts and your plan's data work here with no Passport charge. Data may drop to 2G speeds, and Canada use must stay under 50% of your total use over three months.",
+    "pass": "No pass needed",
+    "caution": "Cricket's pages disagree on some limits. Check your plan.",
+    "url": "https://www.cricketwireless.com/landing/mexico-and-canada-roaming-plans.html",
+    "asOf": "2026-12-01"
    }
   },
   "Argentina": {
@@ -61,6 +98,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Belize": {
@@ -89,6 +160,38 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Not covered by Cricket Passport",
+    "detail": "Cricket Passport does not list this country, so roaming is not available. Use a travel eSIM instead.",
+    "caution": "Confirm on Cricket's list of eligible countries.",
+    "url": "https://www.cricketwireless.com/support/international-roaming-list-of-countries",
+    "asOf": "2026-12-01"
    }
   },
   "Bolivia": {
@@ -117,6 +220,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Brazil": {
@@ -145,6 +282,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Chile": {
@@ -173,6 +344,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Colombia": {
@@ -201,6 +406,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Costa Rica": {
@@ -229,6 +468,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Dominican Republic": {
@@ -257,6 +530,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Ecuador": {
@@ -285,6 +592,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "El Salvador": {
@@ -313,6 +654,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Guatemala": {
@@ -341,6 +716,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Guyana": {
@@ -369,6 +778,38 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Not covered by Cricket Passport",
+    "detail": "Cricket Passport does not list this country, so roaming is not available. Use a travel eSIM instead.",
+    "caution": "Confirm on Cricket's list of eligible countries.",
+    "url": "https://www.cricketwireless.com/support/international-roaming-list-of-countries",
+    "asOf": "2026-12-01"
    }
   },
   "Honduras": {
@@ -397,6 +838,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Nicaragua": {
@@ -425,6 +900,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Panama": {
@@ -453,6 +962,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Paraguay": {
@@ -481,6 +1024,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Peru": {
@@ -509,6 +1086,40 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Uruguay": {
@@ -537,6 +1148,38 @@
     "caution": "AT&T says international use should not exceed your domestic use. Check your plan with AT&T.",
     "url": "https://www.att.com/plans/unlimited-data-plans/roam-latin-america/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Not covered by Cricket Passport",
+    "detail": "Cricket Passport does not list this country, so roaming is not available. Use a travel eSIM instead.",
+    "caution": "Confirm on Cricket's list of eligible countries.",
+    "url": "https://www.cricketwireless.com/support/international-roaming-list-of-countries",
+    "asOf": "2026-12-01"
    }
   },
   "Jamaica": {
@@ -565,6 +1208,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Bahamas": {
@@ -593,6 +1270,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Trinidad & Tobago": {
@@ -621,6 +1332,38 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Not covered by Cricket Passport",
+    "detail": "Cricket Passport does not list this country, so roaming is not available. Use a travel eSIM instead.",
+    "caution": "Confirm on Cricket's list of eligible countries.",
+    "url": "https://www.cricketwireless.com/support/international-roaming-list-of-countries",
+    "asOf": "2026-12-01"
    }
   },
   "Barbados": {
@@ -649,6 +1392,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Cayman Islands": {
@@ -677,6 +1454,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Aruba": {
@@ -705,6 +1516,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Curacao": {
@@ -733,6 +1578,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Grenada": {
@@ -761,6 +1640,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Turks & Caicos": {
@@ -789,6 +1702,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Dominica": {
@@ -817,6 +1764,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Saint Lucia": {
@@ -845,6 +1826,40 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Cricket Passport: $10 a day",
+    "detail": "Unlimited Daily gives unlimited talk, text and data for $10 a day, with speeds that may drop to 2G. A 5 GB for 5 Days pass costs $25. It needs Smart Unlimited ($45/month) or higher. Hotspot is not included.",
+    "pass": "$10/day unlimited, or $25 for 5 GB over 5 days",
+    "perDayUSD": 10,
+    "caution": "Passport is not available on every plan. Check your plan.",
+    "url": "https://www.cricketwireless.com/apps-and-services/international/cricket-passport",
+    "asOf": "2026-12-01"
    }
   },
   "Haiti": {
@@ -873,6 +1888,38 @@
     "caution": "AT&T's free Latin America benefit does not cover the Caribbean. Confirm this country is on AT&T's day-pass destination list.",
     "url": "https://www.att.com/international/day-pass/",
     "asOf": "2026-11-17"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans, or $10 a day",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited include calls, texts and data in 215+ destinations (about 10 GB high-speed a month, then slower). By the Gig and older Unlimited lines pay $0.30 per MB unless they add a pass.",
+    "pass": "Global Travel Pass: $10/day, 5 GB high-speed per day",
+    "perDayUSD": 10,
+    "caution": "Xfinity's pages I read do not list the 215+ destinations. Confirm your country in its coverage checker.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Free on Unlimited Plus, or $10 a day",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming in 215+ countries. Data slows after 10 GB a month on Plus and 20 GB on Premium. Other plans use the Global Day Pass.",
+    "pass": "Global Day Pass: $10 per line per 24 hours",
+    "perDayUSD": 10,
+    "caution": "Spectrum's pages I read do not list every country. Confirm yours in the Spectrum Mobile app or its rates chart.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "No travel pass found",
+    "detail": "Metro says it does not provide service outside the United States, and roaming is offered only in select countries through partner carriers. I did not find a price or data pass for this country.",
+    "caution": "Call Metro at 1-888-863-8768 or check the Metro app before you travel. A travel eSIM is the safer choice.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Not covered by Cricket Passport",
+    "detail": "Cricket Passport does not list this country, so roaming is not available. Use a travel eSIM instead.",
+    "caution": "Confirm on Cricket's list of eligible countries.",
+    "url": "https://www.cricketwireless.com/support/international-roaming-list-of-countries",
+    "asOf": "2026-12-01"
    }
   },
   "Canada": {
@@ -900,6 +1947,39 @@
     "perDayUSD": 12,
     "caution": "AT&T's Canada page does not show the day-pass price or a data limit. The $12 figure comes from a third-party summary, so confirm it with AT&T.",
     "url": "https://www.att.com/international/canada-roaming/",
+    "asOf": "2026-12-01"
+   },
+   "Xfinity Mobile": {
+    "headline": "Included on newer plans",
+    "detail": "Mobile Plus, Mobile Select and Premium Unlimited lines that started after March 22, 2024 include calls, texts and 5 GB of high-speed data a month here, then slower speeds. Other lines can add the Mexico and Canada Unlimited Pass.",
+    "pass": "Mexico and Canada Unlimited Pass: $5/month. Or Global Travel Pass: $10/day.",
+    "caution": "Rules depend on your plan and sign-up date. Check your plan in the Xfinity Mobile app.",
+    "url": "https://www.xfinity.com/learn/mobile/plan/international",
+    "asOf": "2026-12-01"
+   },
+   "Spectrum Mobile": {
+    "headline": "Day Pass: $5 a day in Canada and Mexico",
+    "detail": "Unlimited Plus and Unlimited Plus Premium include roaming at no extra cost. Other plans can buy a Global Day Pass for use here.",
+    "pass": "Global Day Pass: $5 per line per 24 hours in Canada and Mexico",
+    "perDayUSD": 5,
+    "caution": "I could not confirm each plan's data limits abroad. Check your plan in the Spectrum Mobile app.",
+    "url": "https://www.spectrum.com/mobile/plans/international",
+    "asOf": "2026-12-01"
+   },
+   "Metro by T-Mobile": {
+    "headline": "Add-on: $5 or $10 a month",
+    "detail": "Mexico and Canada Unlimited adds unlimited talk and text, plus up to 5 GB ($5) or 10 GB ($10) of high-speed data roaming. It needs a base plan of $40 or higher.",
+    "pass": "$5/month (5 GB) or $10/month (10 GB)",
+    "caution": "Check that your plan qualifies before you travel.",
+    "url": "https://www.metrobyt-mobile.com/shop/services/international",
+    "asOf": "2026-12-01"
+   },
+   "Cricket Wireless": {
+    "headline": "Included on Smart and Supreme Unlimited",
+    "detail": "Unlimited calls and texts and your plan's data work here with no Passport charge. Data may drop to 2G speeds, and Canada use must stay under 50% of your total use over three months.",
+    "pass": "No pass needed",
+    "caution": "Cricket's pages disagree on some limits. Check your plan.",
+    "url": "https://www.cricketwireless.com/landing/mexico-and-canada-roaming-plans.html",
     "asOf": "2026-12-01"
    }
   }

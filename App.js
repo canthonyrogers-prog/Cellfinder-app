@@ -68,10 +68,21 @@ function chooseEsim(esim, tripKey) {
 }
 
 // Carrier home pages, used when a country has no roaming page of its own in the data.
+const EDU = [
+  { h: 'Online when you land.', t: 'Install it at home and your data works as the plane touches down. No airport kiosk line.' },
+  { h: 'Often cheaper than roaming.', t: 'Daily roaming passes add up fast. A multi-day eSIM often costs far less for the same trip.' },
+  { h: 'Keep your number.', t: 'Your US line stays on for texts. Turn its data off abroad to avoid roaming charges.' },
+  { h: 'Nothing to carry.', t: 'It is a download, not a tiny card to lose. Setup takes a few minutes.' },
+  { h: 'Check first.', t: 'Your phone must be unlocked and eSIM-capable. Most recent iPhones and many Android phones are.' },
+];
 const CARRIER_SITES = {
   'T-Mobile': 'https://www.t-mobile.com/',
   Verizon: 'https://www.verizon.com/',
   'AT&T': 'https://www.att.com/',
+  'Xfinity Mobile': 'https://www.xfinity.com/mobile/',
+  'Spectrum Mobile': 'https://www.spectrum.com/mobile',
+  'Metro by T-Mobile': 'https://www.metrobyt-mobile.com/',
+  'Cricket Wireless': 'https://www.cricketwireless.com/',
 };
 
 function rank(networks, hasCoverage) {
@@ -185,7 +196,7 @@ function Roaming({ s, t, home, info }) {
           <>
             <Text style={s.net}>{info.headline}</Text>
             <Text style={s.plan}>{info.detail}</Text>
-            <Text style={s.plan}>{info.pass}</Text>
+            {info.pass ? <Text style={s.plan}>{info.pass}</Text> : null}
             {info.caution ? <Text style={s.note}>{info.caution}</Text> : null}
             <Text style={s.note}>Checked {info.asOf}.</Text>
           </>
@@ -215,6 +226,7 @@ function Main() {
   const [roaming, setRoaming] = useState(bundledRoaming);
   const [tripKey, setTripKey] = useState('7');
   const [menuOpen, setMenuOpen] = useState(false);
+  const [countryMenuOpen, setCountryMenuOpen] = useState(false);
   const [country, setCountry] = useState('');
   const [home, setHome] = useState('');
   const [result, setResult] = useState(null);
@@ -258,7 +270,7 @@ function Main() {
   }, [esims]);
 
   const suggestions = useMemo(() => {
-    const dests = data.destinations.map((d) => ({ city: d.city, country: d.country, sub: d.country }));
+    const dests = data.destinations.map((d) => ({ city: d.city, country: d.country, sub: 'Local networks and travel eSIMs' }));
     const have = new Set(data.destinations.map((d) => normCountry(d.country)));
     const extra = Object.values(esimMap)
       .filter((e) => !have.has(normCountry(e.country)))
@@ -267,9 +279,11 @@ function Main() {
     return [...dests, ...extra];
   }, [data, esimMap]);
 
+  const countryList = useMemo(() => [...new Set(suggestions.map((x) => x.country))].sort((x, y) => x.localeCompare(y)), [suggestions]);
+
   const search = (countryArg) => {
     const co = countryArg !== undefined ? countryArg : country;
-    if (!co.trim()) { setResult(null); setError('Enter a country.'); return; }
+    if (!co.trim()) { setResult(null); setError('Choose a country.'); return; }
     const match = data.destinations.find((d) => normCountry(d.country) === normCountry(co));
     const esim = esimMap[normCountry(co)] || null;
     if (!match && !esim) {
@@ -298,12 +312,15 @@ function Main() {
     { flag: '\u{1F1F2}\u{1F1FD}', country: 'Mexico', grow: 1 },
     { flag: '\u{1F1E8}\u{1F1F7}', country: 'Costa Rica', grow: 1 },
     { flag: '\u{1F1E9}\u{1F1F4}', country: 'Dominican Republic', grow: 1.5 },
+    { flag: '\u{1F1E8}\u{1F1E6}', country: 'Canada', grow: 1 },
+    { flag: '\u{1F1E8}\u{1F1F4}', country: 'Colombia', grow: 1 },
+    { flag: '\u{1F1F5}\u{1F1EA}', country: 'Peru', grow: 1 },
   ];
   const pickCountry = (country) => {
     pick({ country });
   };
 
-  const pick = (x) => { setCountry(x.country); search(x.country); };
+  const pick = (x) => { setCountryMenuOpen(false); setCountry(x.country); search(x.country); };
   const tripEsim = useMemo(() => (result ? chooseEsim(result.esim, tripKey) : null), [result, tripKey]);
   const carriers = roaming?.carriers || data.homeCarriers || [];
   const roamInfo = (country) => {
@@ -320,12 +337,35 @@ function Main() {
           <View style={s.header}>
             <Text style={s.title} accessibilityRole="header">Cell Finder</Text>
             <Text style={s.tagline}>Pick the right SIM before you land.</Text>
+            {!result ? (
+              <View style={s.edu}>
+                <Text style={s.eduTitle} accessibilityRole="header">Why get an eSIM?</Text>
+                {EDU.map((x) => (
+                  <Text key={x.h} style={s.eduText}><Text style={s.eduBold}>{x.h} </Text>{x.t}</Text>
+                ))}
+              </View>
+            ) : null}
           </View>
           <View style={s.body}>
-        <TextInput style={s.input} placeholder="Country" placeholderTextColor={t.placeholder} accessibilityLabel="Country" value={country} onChangeText={setCountry} onSubmitEditing={() => search()} />
+        <Text style={s.fieldLabel}>Country</Text>
+        <TouchableOpacity style={s.select} onPress={() => { setCountryMenuOpen(!countryMenuOpen); setMenuOpen(false); }} accessibilityRole="button" accessibilityLabel={`Country: ${country || 'choose your country'}`} accessibilityState={{ expanded: countryMenuOpen }}>
+          <Text style={[s.selectText, !country && { color: t.placeholder }]}>{country || 'Choose your country'}</Text>
+          <Text style={s.selectCaret}>{countryMenuOpen ? '\u25B2' : '\u25BC'}</Text>
+        </TouchableOpacity>
+        {countryMenuOpen ? (
+          <View style={s.menu}>
+            <ScrollView style={{ maxHeight: 280 }} nestedScrollEnabled keyboardShouldPersistTaps="handled">
+              {countryList.map((c, i) => (
+                <TouchableOpacity key={c} style={[s.menuItem, i < countryList.length - 1 && s.menuLine, c === country && s.menuItemOn]} onPress={() => { setCountry(c); setCountryMenuOpen(false); setError(''); }} accessibilityRole="button" accessibilityState={{ selected: c === country }}>
+                  <Text style={[s.menuText, c === country && s.menuTextOn]}>{c}</Text>
+                </TouchableOpacity>
+              ))}
+            </ScrollView>
+          </View>
+        ) : null}
 
         <Text style={s.fieldLabel}>Days in the country</Text>
-        <TouchableOpacity style={s.select} onPress={() => setMenuOpen(!menuOpen)} accessibilityRole="button" accessibilityLabel={`Days in the country: ${tripLabel(tripKey)}`} accessibilityState={{ expanded: menuOpen }}>
+        <TouchableOpacity style={s.select} onPress={() => { setMenuOpen(!menuOpen); setCountryMenuOpen(false); }} accessibilityRole="button" accessibilityLabel={`Days in the country: ${tripLabel(tripKey)}`} accessibilityState={{ expanded: menuOpen }}>
           <Text style={s.selectText}>{tripLabel(tripKey)}</Text>
           <Text style={s.selectCaret}>{menuOpen ? '\u25B2' : '\u25BC'}</Text>
         </TouchableOpacity>
@@ -341,15 +381,17 @@ function Main() {
 
         {!result && (
           <View style={s.popWrap}>
-            <Text style={s.fieldLabel}>Popular destinations</Text>
-            <View style={s.popRow}>
-              {POPULAR.map((p, i) => (
-                <TouchableOpacity key={p.country} style={[s.popTile, { flexGrow: p.grow }, i < POPULAR.length - 1 && s.popGap]} onPress={() => pickCountry(p.country)} accessibilityRole="button" accessibilityLabel={p.country}>
-                  <Text style={s.popFlag}>{p.flag}</Text>
-                  <Text style={s.popName} numberOfLines={2}>{p.country}</Text>
-                </TouchableOpacity>
-              ))}
-            </View>
+            <Text style={s.fieldLabel}>Popular destinations <Text style={s.hint}>Click on your destination to try</Text></Text>
+            {[POPULAR.slice(0, 3), POPULAR.slice(3)].map((row, r) => (
+              <View key={r} style={[s.popRow, r > 0 && { marginTop: 8 }]}>
+                {row.map((p, i) => (
+                  <TouchableOpacity key={p.country} style={[s.popTile, { flexGrow: p.grow }, i < row.length - 1 && s.popGap]} onPress={() => pickCountry(p.country)} accessibilityRole="button" accessibilityLabel={p.country}>
+                    <Text style={s.popFlag}>{p.flag}</Text>
+                    <Text style={s.popName} numberOfLines={2}>{p.country}</Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+            ))}
           </View>
         )}
 
@@ -377,7 +419,7 @@ function Main() {
             <TouchableOpacity style={s.back} onPress={goBack} accessibilityRole="button" accessibilityLabel="Back to all destinations">
               <Text style={s.backText}>{'\u2039'} Back</Text>
             </TouchableOpacity>
-            <Text style={s.dest} accessibilityRole="header">{result.dest.city ? `${result.dest.city}, ` : ''}{result.dest.country}</Text>
+            <Text style={s.dest} accessibilityRole="header">{result.dest.country}</Text>
             {tripEsim ? <EsimCard s={s} t={t} e={tripEsim} tripKey={tripKey} /> : null}
             {result.esim && !tripEsim ? (
               <Text style={s.intro}>No travel eSIM in our data lasts {tripLabel(tripKey).toLowerCase()} here yet. Try a shorter stay or check the local SIM below.</Text>
@@ -407,7 +449,7 @@ function Main() {
             <Text style={s.sectionLabel}>Try a destination</Text>
             {suggestions.map((x) => (
               <TouchableOpacity key={`${x.city}|${x.country}`} style={s.row} onPress={() => pick(x)} accessibilityRole="button">
-                <Text style={s.rowMain}>{x.city || x.country}</Text>
+                <Text style={s.rowMain}>{x.country}</Text>
                 <Text style={s.rowSub}>{x.sub}</Text>
               </TouchableOpacity>
             ))}
